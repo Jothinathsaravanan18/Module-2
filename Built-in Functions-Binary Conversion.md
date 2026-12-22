@@ -14,7 +14,7 @@ a=16
 print(bin(a))
 
 ## Output
-<img width="562" height="265" alt="image" src="https://github.com/user-attachments/assets/7b23b49f-bccf-4641-af05-5be9f80902d0" />
+ob10000
 
 ## Result
 Thus, the program has been successfully executed.
